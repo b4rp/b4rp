@@ -252,11 +252,132 @@ binaries, misconfigured infrastructure and anything that hides a flag.
 
 <div align="center">
 
+<h2>Writeups</h2>
+
+<a href="https://b4rp.github.io">
+<img width="80%" src="https://b4rp.github.io/og.jpg" alt="b4rp.github.io" />
+</a>
+
+<p>CTF and Hack The Box writeups, step by step, in Spanish and English: <a href="https://b4rp.github.io"><strong>b4rp.github.io</strong></a></p>
+
+</div>
+
+<table>
+<tr>
+<td width="30%">
+<a href="https://b4rp.github.io/posts/bitbastion-web/?lang=en"><strong>BitBastion · Web</strong></a>
+</td>
+<td>
+24 challenges: SQLi, JWT, SSRF, SSTI and the full La Fortaleza chain.
+</td>
+</tr>
+<tr>
+<td width="30%">
+<a href="https://b4rp.github.io/posts/bitbastion-osint/?lang=en"><strong>BitBastion · OSINT</strong></a>
+</td>
+<td>
+4 challenges: profiles, geolocation and alibis.
+</td>
+</tr>
+<tr>
+<td width="30%">
+<a href="https://b4rp.github.io/posts/bitbastion-reversing/?lang=en"><strong>BitBastion · Reversing</strong></a>
+</td>
+<td>
+7 challenges: Ghidra, Python bytecode, a virtual machine and a keygen.
+</td>
+</tr>
+<tr>
+<td width="30%">
+<a href="https://b4rp.github.io/posts/bitbastion-crypto/?lang=en"><strong>BitBastion · Crypto</strong></a>
+</td>
+<td>
+10 challenges: classic ciphers, XOR and RSA.
+</td>
+</tr>
+<tr>
+<td width="30%">
+<a href="https://b4rp.github.io/posts/bitbastion-forense/?lang=en"><strong>BitBastion · Forensics</strong></a>
+</td>
+<td>
+10 challenges: git, pcap and SQLite.
+</td>
+</tr>
+<tr>
+<td width="30%">
+<a href="https://b4rp.github.io/posts/bitbastion-stego/?lang=en"><strong>BitBastion · Stego</strong></a>
+</td>
+<td>
+11 challenges: LSB, spectrograms and invisible text.
+</td>
+</tr>
+<tr>
+<td width="30%">
+<a href="https://b4rp.github.io/posts/bitbastion-misc/?lang=en"><strong>BitBastion · Misc</strong></a>
+</td>
+<td>
+11 challenges: Morse, ZIP, QR and Brainfuck.
+</td>
+</tr>
+<tr>
+<td width="30%">
+<a href="https://b4rp.github.io/posts/mailing/?lang=en"><strong>Mailing</strong></a>
+</td>
+<td>
+Hack The Box, Windows.
+</td>
+</tr>
+<tr>
+<td width="30%">
+<a href="https://b4rp.github.io/posts/manage/?lang=en"><strong>Manage</strong></a>
+</td>
+<td>
+Hack The Box, Linux.
+</td>
+</tr>
+</table>
+
+<br>
+
+<div align="center">
+
 <h2>Projects</h2>
 
 </div>
 
 <table>
+<tr>
+<td width="30%">
+<a href="https://github.com/b4rp/bitbastionctf"><strong>bitbastionctf</strong></a>
+</td>
+<td>
+BitBastion CTF: 77 challenges in seven categories, ready to play locally with Docker.
+</td>
+</tr>
+<tr>
+<td width="30%">
+<a href="https://github.com/b4rp/b4rp.github.io"><strong>b4rp.github.io</strong></a>
+</td>
+<td>
+My website. Letters that turn into figures, spiders and a dog, with no frameworks. JavaScript.
+</td>
+</tr>
+<tr>
+<td width="30%">
+<a href="https://github.com/b4rp/ovpnctl"><strong>ovpnctl</strong></a>
+</td>
+<td>
+Pick a .ovpn from the current folder with fzf and connect in the background, one tunnel at a time. Shell.
+</td>
+</tr>
+<tr>
+<td width="30%">
+<a href="https://github.com/b4rp/hosts-fixer"><strong>hosts-fixer</strong></a>
+</td>
+<td>
+Pin lab domains to their IPs in /etc/hosts. Shell.
+</td>
+</tr>
 <tr>
 <td width="30%">
 <a href="https://github.com/b4rp/sistema-hospitalario"><strong>sistema-hospitalario</strong></a>
@@ -299,6 +420,10 @@ Hospital management system built for a databases course. Python.
 <div align="center">
 
 <h2>Connect</h2>
+
+<a href="https://b4rp.github.io">
+<img src="https://img.shields.io/badge/Website-b4rp.github.io-7209B7?style=for-the-badge"/>
+</a>
 
 <a href="https://x.com/B4RPX">
 <img src="https://img.shields.io/badge/X-@B4RPX-000000?style=for-the-badge&logo=x&logoColor=white"/>
